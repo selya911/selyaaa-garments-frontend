@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --brand-pink: #eb1d8b;
+    --brand-pink-soft: #fff1f7;
+    --brand-charcoal: #3f4041;
+    --brand-gray: #6d6e71;
+    --brand-cream: #fff8fb;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply text-gray-900;
+    font-family: 'Nunito', 'Avenir Next Rounded', 'Arial Rounded MT Bold', 'Trebuchet MS', sans-serif;
+    background:
+      radial-gradient(circle at top left, rgba(231, 106, 133, 0.14), transparent 28%),
+      linear-gradient(180deg, #fff7fa 0%, #ffeef4 55%, #fffafb 100%);
+  }
+
+  ::selection {
+    background: rgba(231, 106, 133, 0.22);
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary-600 text-white px-4 py-2 rounded-md hover:bg-primary-700 transition-colors font-medium;
+  }
+  .btn-secondary {
+    @apply bg-white text-gray-700 border border-gray-300 px-4 py-2 rounded-md hover:bg-gray-50 transition-colors font-medium;
+  }
+  .card {
+    @apply bg-white rounded-lg shadow-sm border border-gray-100 overflow-hidden;
+  }
+}
